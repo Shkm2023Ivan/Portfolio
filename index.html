@@ -50,7 +50,6 @@
             animation: fadeUp 0.7s ease both;
         }
 
-        /* Gold corner ornament */
         .resume::before, .resume::after {
             content: '';
             position: absolute;
@@ -348,37 +347,6 @@
             color: var(--gold-dark);
         }
 
-        /* Other projects */
-        .other-list { list-style: none; }
-        .other-list li {
-            display: grid;
-            grid-template-columns: auto 1fr;
-            gap: 0 14px;
-            padding: 10px 0;
-            border-bottom: 1px solid rgba(0,0,0,0.05);
-            font-size: 13.5px;
-        }
-        .other-list li:last-child { border-bottom: none; }
-        .other-list .ol-name {
-            font-weight: 600;
-            color: var(--ink);
-            white-space: nowrap;
-        }
-        .other-list .ol-name::after {
-            content: ':';
-            color: var(--gold);
-        }
-        .other-list .ol-desc {
-            color: var(--ink-soft);
-            font-weight: 300;
-        }
-        .other-list .ol-name a {
-            color: inherit;
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-        .other-list .ol-name a:hover { color: var(--gold-dark); }
-
         /* ====== FOOTER ====== */
         .footer {
             border-top: 1px solid var(--rule);
@@ -386,11 +354,6 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-        }
-        .footer::before {
-            content: '';
-            position: absolute;
-            /* skip */
         }
         .footer-note {
             font-family: 'DM Mono', monospace;
@@ -505,12 +468,12 @@
             <section class="m-section">
                 <h2 class="m-label">Про мене</h2>
                 <p class="about-text">
-                    Мені <strong>15 років</strong>. Я амбітний та вмотивований Junior-розробник з фокусом на Full-Stack та WordPress. Захоплююся створенням сучасних, швидких та красивих вебсайтів — поєдную технічну логіку бекенду (PHP/MySQL) з естетичним дизайном фронтенду. Швидко навчаюся та не боюся складних завдань.
+                    Мені <strong>15 років</strong>. Я амбітний та вмотивований Junior-розробник з фокусом на Full-Stack та WordPress. Займаюсь розробкою сайтів на WordPress: створюю теми, підключаю плагіни та налаштовую функціонал під потреби бізнесу. Поєдную технічну логіку бекенду (PHP/MySQL) з естетичним дизайном фронтенду. Швидко навчаюся та не боюся складних завдань.
                 </p>
                 <div class="availability-block">
                     <div class="avail-item">
-                        <div class="ai-key">Формат</div>
-                        <div class="ai-val">Проєктна / Неповна зайнятість</div>
+                        <div class="ai-key">Напрямок</div>
+                        <div class="ai-val">Розробка сайтів на WordPress</div>
                     </div>
                     <div class="avail-item">
                         <div class="ai-key">Доступність</div>
@@ -520,56 +483,48 @@
             </section>
 
             <section class="m-section">
-                <h2 class="m-label">Портфоліо та Проєкти</h2>
+                <h2 class="m-label">Портфоліо</h2>
 
                 <div class="project">
-                    <a class="project-name" href="https://shkm2023ivan.github.io/Porten/" target="_blank">Porten — Магазин годинників</a>
-                    <a class="project-link-arrow" href="https://shkm2023ivan.github.io/Porten/" target="_blank">↗</a>
-                    <p class="project-stack">HTML5 · CSS3 · JavaScript · Responsive</p>
-                    <p class="project-desc">Розробка Frontend преміального онлайн-магазину годинників. Упор на чисту верстку, сучасну стилістику та ідеальну роботу на будь-яких пристроях.</p>
+                    <a class="project-name" href="https://smeg-service.in.ua/" target="_blank">Smeg Service</a>
+                    <a class="project-link-arrow" href="https://smeg-service.in.ua/" target="_blank">↗</a>
+                    <p class="project-stack">WordPress</p>
+                    <p class="project-desc">Вебсайт сервісного центру з ремонту техніки Smeg.</p>
                 </div>
 
                 <div class="project">
-                    <a class="project-name" href="https://shkm2023ivan.github.io/Boldo/" target="_blank">Boldo</a>
-                    <a class="project-link-arrow" href="https://shkm2023ivan.github.io/Boldo/" target="_blank">↗</a>
-                    <p class="project-stack">HTML5 · CSS3 · JavaScript · Responsive</p>
-                    <p class="project-desc">Сучасний вебпроєкт з акцентом на якісну верстку та привабливий інтерфейс.</p>
+                    <a class="project-name" href="https://gaggenau-service.kiev.ua/" target="_blank">Gaggenau Service</a>
+                    <a class="project-link-arrow" href="https://gaggenau-service.kiev.ua/" target="_blank">↗</a>
+                    <p class="project-stack">WordPress</p>
+                    <p class="project-desc">Вебсайт сервісного центру з ремонту техніки Gaggenau.</p>
                 </div>
 
                 <div class="project">
-                    <a class="project-name" href="http://shkmivan.mywebcommunity.org/home.html" target="_blank">Туристичний портал</a>
-                    <a class="project-link-arrow" href="http://shkmivan.mywebcommunity.org/home.html" target="_blank">↗</a>
-                    <p class="project-stack">PHP · MySQL · HTML5 · CSS3</p>
-                    <p class="project-desc">Вебплатформа для пошуку та бронювання подорожей. Реалізовано динамічний контент, структуру сайту та взаємодію з базою даних.</p>
+                    <a class="project-name" href="https://bosch-partner.kyiv.ua/" target="_blank">Bosch Partner</a>
+                    <a class="project-link-arrow" href="https://bosch-partner.kyiv.ua/" target="_blank">↗</a>
+                    <p class="project-stack">WordPress</p>
+                    <p class="project-desc">Сайт авторизованого партнера Bosch із послугами сервісного обслуговування.</p>
                 </div>
 
                 <div class="project">
-                    <a class="project-name" href="http://myblogivan.mywebcommunity.org/" target="_blank">Мій блог</a>
-                    <a class="project-link-arrow" href="http://myblogivan.mywebcommunity.org/" target="_blank">↗</a>
-                    <p class="project-stack">PHP · MySQL · HTML5 · CSS3</p>
-                    <p class="project-desc">Особистий блог-платформа з динамічним контентом та зручним інтерфейсом для публікацій.</p>
+                    <a class="project-name" href="https://service-kotlov.kyiv.ua/" target="_blank">Сервіс котлів</a>
+                    <a class="project-link-arrow" href="https://service-kotlov.kyiv.ua/" target="_blank">↗</a>
+                    <p class="project-stack">WordPress</p>
+                    <p class="project-desc">Вебсайт сервісу з ремонту та обслуговування котлів.</p>
                 </div>
 
                 <div class="project">
-                    <a class="project-name" href="https://shkm2023ivan.github.io/kofeee/" target="_blank">Kofeee — Кавовий сайт</a>
-                    <a class="project-link-arrow" href="https://shkm2023ivan.github.io/kofeee/" target="_blank">↗</a>
-                    <p class="project-stack">HTML5 · CSS3 · JavaScript · Responsive</p>
-                    <p class="project-desc">Тематичний лендінг для кав'ярні з сучасним дизайном та атмосферною стилістикою.</p>
+                    <a class="project-name" href="https://clinic-service.kyiv.ua/" target="_blank">Clinic Service</a>
+                    <a class="project-link-arrow" href="https://clinic-service.kyiv.ua/" target="_blank">↗</a>
+                    <p class="project-stack">WordPress</p>
+                    <p class="project-desc">Вебсайт сервісного центру з ремонту медичної техніки.</p>
                 </div>
 
                 <div class="project">
-                    <p class="project-name">Інші розробки</p>
-                    <p class="project-stack">PHP · MySQL · CSS3 · Modern Effects</p>
-                    <ul class="other-list" style="grid-column: 1/-1;">
-                        <li>
-                            <span class="ol-name">Фітнес-трекер</span>
-                            <span class="ol-desc">Вебдодаток (PHP/MySQL) для логування активності та підрахунку результатів.</span>
-                        </li>
-                        <li>
-                            <span class="ol-name">Space Research Interface</span>
-                            <span class="ol-desc">Складна тематична верстка з використанням сучасних CSS-ефектів.</span>
-                        </li>
-                    </ul>
+                    <a class="project-name" href="https://viessmann-service.kyiv.ua/" target="_blank">Viessmann Service</a>
+                    <a class="project-link-arrow" href="https://viessmann-service.kyiv.ua/" target="_blank">↗</a>
+                    <p class="project-stack">WordPress</p>
+                    <p class="project-desc">Вебсайт сервісного центру з обслуговування котлів та систем опалення Viessmann.</p>
                 </div>
 
             </section>
@@ -579,7 +534,7 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-        <span class="footer-note">Іван Черкаський · Junior Developer · Резюме 2026  </span>
+        <span class="footer-note">Іван Черкаський · Junior Developer · Резюме 2026</span>
         <span class="footer-year">2026</span>
     </footer>
 
